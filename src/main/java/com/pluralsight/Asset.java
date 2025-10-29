@@ -1,6 +1,6 @@
 package com.pluralsight;
 
-public class Asset {
+public abstract class Asset {
     private String description;
     private String dateAcquired;
     private double originalCost;
@@ -36,7 +36,6 @@ public class Asset {
         return originalCost;
     }
 
-    public double getValue() {
-        return 0;
-    }
+    public abstract double getValue();
+
 }
